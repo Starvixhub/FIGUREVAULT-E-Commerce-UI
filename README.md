@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Figurevault1.jpg" alt="FIGUREVAULT" width="100%">
+  <img src="FigureVault01.jpg" alt="FIGUREVAULT" width="100%">
 </p>
 
 # FIGUREVAULT
