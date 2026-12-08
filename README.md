@@ -1,66 +1,3 @@
-<p align="center">
-  <img src="FigureVault01.jpg" alt="FIGUREVAULT" width="100%">
-</p>
-
-# FIGUREVAULT
-
-FIGUREVAULT is a modern e-commerce UI for action figures, anime characters, gaming collectibles, and miniature models.
-
-Combining a bold gallery-inspired aesthetic with conversion-focused UX, it delivers a fast, responsive storefront built for collectors.
-
-## Screenshot
-
-<p align="center">
-  <img src="FIGUREVAULT-E-Commerce-UI.png" alt="FIGUREVAULT" width="100%">
-</p>
-
-## Features
-
-* Responsive e-commerce layout
-* Collector-focused product showcase
-* Collection categories
-* Featured figures and new arrivals
-* RC & miniature models section
-* Interactive cart feedback
-* Newsletter interaction
-* Responsive mobile navigation
-* Dark, white, and red visual system
-* Smooth hover and interaction effects
-
-## 🛠️ Built With
-
-* HTML5
-* CSS3
-* JavaScript
-* Google Fonts
-* Unsplash
-
-## 📁 Project Structure
-
-```text
-FIGUREVAULT/
-├── index.html
-├── FigureVault.jpg
-└── README.md
-```
-
-## Live Demo
-
-* [🌐 GitHub Pages](https://starvixdev.github.io/FIGUREVAULT/)
-* [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a11545-2143-704c-b976-e466b08de5e1) 
-
-## License
-
-This project is licensed under the MIT License.
-
-See the [LICENSE](LICENSE) file for the full license text.
-
-## Credits
-
-**STARVIX**
-
-**DESIGN & DEVELOPER BY SINA REZAEI**
-
  <p align="center">
   <img src="FigureVault01.jpg" alt="FIGUREVAULT | Collectibles & Figures Store" width="100%">
 </p>
@@ -77,13 +14,11 @@ Rather than presenting products through a conventional online store layout, FIGU
 
 The result is a modern storefront where collectible figures and miniature models take center stage.
 
-## 🖼️ Preview
-
 <p align="center">
   <img src="FIGUREVAULT-E-Commerce-UI.png" alt="FIGUREVAULT E-Commerce Interface Preview" width="100%">
 </p>
 
-## ✨ Features
+## ✅ Features
 
 - Responsive e-commerce storefront layout
 - Collector-focused product showcase
