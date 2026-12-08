@@ -11,7 +11,7 @@ Combining a bold gallery-inspired aesthetic with conversion-focused UX, it deliv
 ## Screenshot
 
 <p align="center">
-  <img src="starvixhub-github-io-FIGUREVAULT.png" alt="FIGUREVAULT" width="100%">
+  <img src="FIGUREVAULT-E-Commerce-UI.png" alt="FIGUREVAULT" width="100%">
 </p>
 
 ## Features
